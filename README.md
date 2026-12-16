@@ -28,7 +28,7 @@ The app uses [TheMealDB API](https://www.themealdb.com/) to retrieve recipe info
 - shared_preferences
 
 ## Flutter Version
-[Paste the first line from `flutter --version` here.]
+ flutter --version 3.50.3
 
 ## How to Run
 1. Clone this repository:
