@@ -1,8 +1,8 @@
 # Recipe Explorer
 
 ## Student Information
-- **Name:** [Sherpa Mingmar Dorjey]
-- **Student ID:** 2024591048
+- **Name:** [Gurung Aliza]
+- **Student ID:** 2024791005
 - **App Name:** HamroMenu
 - **Course:** Mobile App Design (Flutter), Semester 2026-2
 
@@ -33,11 +33,11 @@ The app uses [TheMealDB API](https://www.themealdb.com/) to retrieve recipe info
 ## How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com/lordming-07/mobile-app-final-2024591048.git
+   git clone https://github.com/gurungaliza46/mobile-app-final-2024791005.git
    ```
 2. Open the project folder:
    ```bash
-   cd mobile-app-final-2024591048
+   cd mobile-app-final-2024791005
    ```
 3. Install dependencies:
    ```bash
@@ -68,5 +68,5 @@ The app uses [TheMealDB API](https://www.themealdb.com/) to retrieve recipe info
 - [Pull-to-refresh]
 
 ## Author
-Created by Ming!  
-Student ID: 2024591048
+Created by Aliza
+Student ID: 2024791005
