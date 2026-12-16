@@ -60,7 +60,6 @@ The app uses [TheMealDB API](https://www.themealdb.com/) to retrieve recipe info
 ![Favorites Screen](assets/screenshots/favorites.png)
 
 ## Optional Extensions
-[List only the extensions you actually implemented.]
 - [Random Meal button]
 - [Filter meals by area]
 - [Dark mode switch]
