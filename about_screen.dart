@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import '../constants.dart';
 
 /// Shows the student's name, student ID and photo.
-/// The photo file is assets/profile.jpg (declared in pubspec.yaml).
+/// The photo file is assets/profile.jpg.jpeg (declared in pubspec.yaml).
 class AboutScreen extends StatelessWidget {
   const AboutScreen({super.key});
 
@@ -21,7 +21,7 @@ class AboutScreen extends StatelessWidget {
             children: [
               ClipOval(
                 child: Image.asset(
-                  'assets/profile.jpg',
+                  'assets/profile.jpg.jpeg',
                   width: 140.0,
                   height: 140.0,
                   fit: BoxFit.cover,
