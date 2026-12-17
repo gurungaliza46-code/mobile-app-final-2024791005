@@ -7,7 +7,7 @@
 - **Course:** Mobile App Design (Flutter), Semester 2026-2
 
 ## About the App
-HamroMenu is a Flutter mobile application that allows users to discover recipes, browse meals by category, search for meals, view recipe details, and save their favorite recipes.
+My menu is a Flutter mobile application that allows users to discover recipes, browse meals by category, search for meals, view recipe details, and save their favorite recipes.
 
 The app uses [TheMealDB API](https://www.themealdb.com/) to retrieve recipe information.
 
