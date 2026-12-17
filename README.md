@@ -3,7 +3,7 @@
 ## Student Information
 - **Name:** [Gurung Aliza]
 - **Student ID:** 2024791005
-- **App Name:** HamroMenu
+- **App Name:** My Menu
 - **Course:** Mobile App Design (Flutter), Semester 2026-2
 
 ## About the App
